@@ -2,8 +2,8 @@
 
 PAD-DIQA is the first publicly available dermatological image quality assessment (DIQA) dataset annotated with continuous Mean Opinion Scores (MOS). This repository provides the dataset, annotation protocol and source code presented in the paper:
 
-Neurips paper's page: [https://neurips.cc/virtual/2026/loc/atlanta/173524](https://neurips.cc/virtual/2026/loc/atlanta/173524)
-Download paper: [https://openreview.net/forum?id=LtLhM0CfiY](https://openreview.net/forum?id=LtLhM0CfiY)
+- Neurips paper's page: [https://neurips.cc/virtual/2026/loc/atlanta/173524](https://neurips.cc/virtual/2026/loc/atlanta/173524)
+- Download paper: [https://openreview.net/forum?id=LtLhM0CfiY](https://openreview.net/forum?id=LtLhM0CfiY)
 
 The goal of this repository is to support reproducible research on dermatological image quality assessment and quality-aware AI pipelines for skin lesion analysis.
 
